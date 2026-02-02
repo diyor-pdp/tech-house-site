@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kirish – Tech House</title>
+
+  <link rel="stylesheet" href="../css/login.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+<div class="auth-wrapper">
+
+  <div class="auth-left">
+    <div class="brand">
+      <i class="fas fa-house"></i>
+      <span>Tech House</span>
+    </div>
+
+    <h1>
+      Kelajak texnologiyalari<br />
+      bugun uyingizda
+    </h1>
+
+    <p>
+      Eng so‘nggi rusumdagi maishiy texnika va aqlli uy jihozlari.
+      Sifat kafolati va bepul yetkazib berish xizmati.
+    </p>
+
+    <div class="dots">
+      <span class="active"></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <div class="auth-right">
+    <h2>Kirish</h2>
+    <p class="subtitle">
+      Hisobingizga kirish uchun ma’lumotlaringizni kiriting
+    </p>
+
+    <form id="loginForm">
+      <label>Email yoki Telefon</label>
+      <input type="text" placeholder="example@mail.com yoki +998..." required />
+
+      <label>Parol</label>
+      <div class="password-box">
+        <input type="password" id="password" required />
+        <i class="far fa-eye" id="togglePassword"></i>
+      </div>
+
+      <div class="options">
+        <label class="remember">
+          <input type="checkbox" />
+          Meni eslab qol
+        </label>
+        <a href="#">Parolni unutdingizmi?</a>
+      </div>
+
+      <button type="submit" class="btn-primary">Kirish</button>
+    </form>
+
+    <p class="register">
+      Hisobingiz yo‘qmi?
+      <a href="register.html">Ro‘yxatdan o‘tish</a>
+    </p>
+  </div>
+
+</div>
+
+<script src="../js/login.js"></script>
+</body>
+</html>

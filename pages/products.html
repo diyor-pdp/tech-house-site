@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahsulotlar - Tech House</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/products.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-house-laptop"></i>
+                    <span>Tech House</span>
+                </div>
+                <nav class="nav" id="navMenu">
+                    <a href="../index.html" class="nav-link">Bosh sahifa</a>
+                    <a href="about.html" class="nav-link">Biz haqimizda</a>
+                    <a href="services.html" class="nav-link">Xizmatlar</a>
+                    <a href="products.html" class="nav-link active">Mahsulotlar</a>
+                    <a href="loyalty.html" class="nav-link">Sodiqlik dasturi</a>
+                    <a href="locations.html" class="nav-link">Manzillar</a>
+                    <a href="contact.html" class="nav-link">Aloqa</a>
+                </nav>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+                <div class="header-actions">
+
+  
+  <a href="wishlist.html" class="icon-btn wishlist-link">
+    <i class="far fa-heart"></i>
+    <span id="wishlist-count" class="badge">0</span>
+  </a>
+
+  <a href="cart.html" class="icon-btn cart-btn">
+    <i class="fas fa-shopping-cart"></i>
+    <span id="cart-count" class="badge">0</span>
+  </a>
+
+
+  <a href="/pages/login.html" class="btn-primary">Kirish</a>
+
+</div>
+
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Barcha mahsulotlar</h1>
+            <p>Uyingiz uchun kerakli barcha texnikalar bir joyda</p>
+        </div>
+    </section>
+
+    <section class="products-main">
+        <div class="container">
+            <div class="products-layout">
+                <aside class="filters-sidebar">
+                    <div class="filter-section">
+                        <h3>Kategoriyalar</h3>
+                        <div class="filter-options">
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="all" checked>
+                                <span>Barcha mahsulotlar</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="kitchen">
+                                <span>Oshxona uchun</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="cleaning">
+                                <span>Tozalash texnikasi</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="climate">
+                                <span>Iqlim texnikasi</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="laundry">
+                                <span>Kir yuvish</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="personal">
+                                <span>Shaxsiy parvarishlash</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-section">
+                        <h3>Narx oralig'i</h3>
+                        <div class="price-range">
+                            <input type="number" id="min-price" placeholder="Min" value="0">
+                            <span>-</span>
+                            <input type="number" id="max-price" placeholder="Max" value="10000000">
+                        </div>
+                        <button class="apply-price-btn">Qo'llash</button>
+                    </div>
+
+                    <div class="filter-section">
+                        <h3>Brend</h3>
+                        <div class="filter-options">
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="xiaomi">
+                                <span>Xiaomi</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="bosch">
+                                <span>Bosch</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="lg">
+                                <span>LG</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="philips">
+                                <span>Philips</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="samsung">
+                                <span>Samsung</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button class="reset-filters-btn">Filtlarni tozalash</button>
+                </aside>
+
+                <div class="products-content">
+                    <div class="products-toolbar">
+                        <div class="results-count">
+                            <span id="results-count">24</span> ta mahsulot topildi
+                        </div>
+                        <div class="sort-options">
+                            <label for="sort-select">Saralash:</label>
+                            <select id="sort-select">
+                                <option value="default">Standart</option>
+                                <option value="price-asc">Narx: Arzon → Qimmat</option>
+                                <option value="price-desc">Narx: Qimmat → Arzon</option>
+                                <option value="name-asc">Nomi: A → Z</option>
+                                <option value="name-desc">Nomi: Z → A</option>
+                                <option value="newest">Yangi kelganlar</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="products-grid">
+                        <div class="product-card" data-category="cleaning" data-brand="xiaomi" data-price="2450000">
+                            <div class="product-badge new">Yangi</div>
+                            <button class="wishlist-btn" aria-label="Sevimlilarga qo'shish">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="Robot Vacuum">
+                            </div>
+                            <div class="product-info">
+                                <h3>Robot changyutgich Xiaomi Robot Vacuum S10</h3>
+                                <div class="product-price">
+                                    <span class="price">2 450 000 so'm</span>
+                                </div>
+                                <button class="add-to-cart-btn">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="kitchen" data-brand="zifflar" data-price="650000">
+                            <button class="wishlist-btn" aria-label="Sevimlilarga qo'shish">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1564834744159-ff0ea41ba4b9?w=400&q=80" alt="Electric Kettle">
+                            </div>
+                            <div class="product-info">
+                                <h3>Zifflar ZFK-8725D elektr choynagi</h3>
+                                <div class="product-price">
+                                    <span class="price">650 000 so'm</span>
+                                </div>
+                                <button class="add-to-cart-btn">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="climate" data-brand="lg" data-price="890000">
+                            <button class="wishlist-btn" aria-label="Sevimlilarga qo'shish">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1585515320310-259814833e62?w=400&q=80" alt="Air Conditioner">
+                            </div>
+                            <div class="product-info">
+                                <h3>Havo namlagich 9L, aromaterapiya</h3>
+                                <div class="product-price">
+                                    <span class="price">890 000 so'm</span>
+                                </div>
+                                <button class="add-to-cart-btn">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="kitchen" data-brand="bosch" data-price="3200000">
+                            <button class="wishlist-btn" aria-label="Sevimlilarga qo'shish">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=400&q=80" alt="Refrigerator">
+                            </div>
+                            <div class="product-info">
+                                <h3>Bosch KGN39VBEG sovutgich</h3>
+                                <div class="product-price">
+                                    <span class="price">3 200 000 so'm</span>
+                                </div>
+                                <button class="add-to-cart-btn">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="laundry" data-brand="lg" data-price="5100000">
+                            <div class="product-badge discount">-15%</div>
+                            <button class="wishlist-btn" aria-label="Sevimlilarga qo'shish">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1626806819282-2c1dc01a5e0c?w=400&q=80" alt="Washing Machine">
+                            </div>
+                            <div class="product-info">
+                                <h3>Kir yuvish mashinasi LG AI DD</h3>
+                                <div class="product-price">
+                                    <span class="price">5 100 000 so'm</span>
+                                    <span class="old-price">6 000 000 so'm</span>
+                                </div>
+                                <button class="add-to-cart-btn">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="personal" data-brand="philips" data-price="800000">
+                            <button class="wishlist-btn" aria-label="Sevimlilarga qo'shish">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="Iron">
+                            </div>
+                            <div class="product-info">
+                                <h3>Philips DST5040 dazmol</h3>
+                                <div class="product-price">
+                                    <span class="price">800 000 so'm</span>
+                                </div>
+                                <button class="add-to-cart-btn">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="kitchen" data-brand="bosch" data-price="1150000">
+                            <button class="wishlist-btn" aria-label="Sevimlilarga qo'shish">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1570222094114-d054a817e56b?w=400&q=80" alt="Blender">
+                            </div>
+                            <div class="product-info">
+                                <h3>Blender Bosch SilentMixx</h3>
+                                <div class="product-price">
+                                    <span class="price">1 150 000 so'm</span>
+                                </div>
+                                <button class="add-to-cart-btn">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="kitchen" data-brand="philips" data-price="4500000">
+                            <div class="product-badge discount">-25%</div>
+                            <button class="wishlist-btn" aria-label="Sevimlilarga qo'shish">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=400&q=80" alt="Coffee Machine">
+                            </div>
+                            <div class="product-info">
+                                <h3>Kofe mashinasi Philips Series 2200</h3>
+                                <div class="product-price">
+                                    <span class="price">4 500 000 so'm</span>
+                                    <span class="old-price">6 000 000 so'm</span>
+                                </div>
+                                <button class="add-to-cart-btn">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pagination">
+                        <button class="page-btn" disabled>
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">3</button>
+                        <button class="page-btn">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="logo footer-logo">
+                        <i class="fas fa-house-laptop"></i>
+                        <span>Tech House</span>
+                    </div>
+                    <p>Uyingiz uchun eng zamonaviy va sifatli texnikalar. Ishonchli va qulay xaridlar markazida xush kelibsiz.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Kompaniya</h3>
+                    <ul>
+                        <li><a href="about.html">Biz haqimizda</a></li>
+                        <li><a href="locations.html">Manzillar</a></li>
+                        <li><a href="contact.html">Aloqa</a></li>
+                        <li><a href="#">Bo'sh ish o'rinlari</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Mijozlar uchun</h3>
+                    <ul>
+                        <li><a href="#">Ko'p so'raladigan savollar</a></li>
+                        <li><a href="#">Yetkazib berish</a></li>
+                        <li><a href="#">Qaytarish shartlari</a></li>
+                        <li><a href="loyalty.html">Maxfiylik siyosati</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Bog'lanish</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Toshkent sh., Shayxontohur tumani, Qoratosh ko'chasi 15-uy</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+998 71 200-00-00</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>techhouse@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tech House. Barcha huquqlar himoyalangan.</p>
+                <div class="footer-links">
+                    <a href="#">Foydalanish shartlari</a>
+                    <a href="#">Maxfiylik</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/products.js"></script>
+</body>
+</html>

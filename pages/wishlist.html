@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sevimlilar – Tech House</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/wishlist.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <div class="header-content">
+      <div class="logo">
+        <i class="fas fa-house-laptop"></i>
+        <span>Tech House</span>
+      </div>
+      <nav class="nav" id="navMenu">
+        <a href="../index.html" class="nav-link">Bosh sahifa</a>
+        <a href="about.html" class="nav-link">Biz haqimizda</a>
+        <a href="services.html" class="nav-link">Xizmatlar</a>
+        <a href="products.html" class="nav-link">Mahsulotlar</a>
+        <a href="loyalty.html" class="nav-link">Sodiqlik dasturi</a>
+        <a href="locations.html" class="nav-link">Manzillar</a>
+        <a href="contact.html" class="nav-link">Aloqa</a>
+      </nav>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="header-actions">
+        <a href="wishlist.html" class="icon-btn">
+          <i class="fas fa-heart"></i>
+        </a>
+        <a href="cart.html" class="icon-btn cart-btn">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="badge" id="cart-count">0</span>
+        </a>
+        <button class="btn-primary">Kirish</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="wishlist-section">
+  <div class="container">
+
+    <div class="wishlist-title">
+      <i class="far fa-heart"></i>
+      <h1>Sevimlilar</h1>
+      <span id="wishlist-count">(0)</span>
+    </div>
+
+    <div class="wishlist-grid" id="wishlistGrid"></div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-column">
+        <div class="logo footer-logo">
+          <i class="fas fa-house-laptop"></i>
+          <span>Tech House</span>
+        </div>
+        <p>Uyingiz uchun zamonaviy va sifatli texnikalar. Ishonchli xaridlar markazi.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Kompaniya</h3>
+        <ul>
+          <li><a href="about.html">Biz haqimizda</a></li>
+          <li><a href="locations.html">Manzillar</a></li>
+          <li><a href="contact.html">Aloqa</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Mijozlar uchun</h3>
+        <ul>
+          <li><a href="#">Yetkazib berish</a></li>
+          <li><a href="#">Qaytarish shartlari</a></li>
+          <li><a href="loyalty.html">Sodiqlik dasturi</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Bog‘lanish</h3>
+        <ul class="contact-info">
+          <li><i class="fas fa-map-marker-alt"></i> Toshkent sh.</li>
+          <li><i class="fas fa-phone"></i> +998 71 200-00-00</li>
+          <li><i class="fas fa-envelope"></i> techhouse@gmail.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Tech House. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+const wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+const products = [
+  {
+    id: 1,
+    name: "Robot changyutgich Xiaomi Robot Vacuum S10",
+    price: "2 450 000 so'm",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80"
+  }
+];
+
+const grid = document.getElementById("wishlistGrid");
+document.getElementById("wishlist-count").innerText = `(${wishlist.length})`;
+
+wishlist.forEach(id => {
+  const p = products.find(x => x.id == id);
+  if (!p) return;
+
+  grid.innerHTML += `
+    <div class="wishlist-card">
+      <div class="wishlist-image">
+        <img src="${p.image}">
+      </div>
+      <div class="wishlist-info">
+        <h3>${p.name}</h3>
+        <p class="wishlist-price">${p.price}</p>
+        <button class="btn-primary view-btn" data-id="${p.id}">Ko‘rish</button>
+      </div>
+    </div>
+  `;
+});
+
+document.querySelectorAll(".view-btn").forEach(btn => {
+  btn.onclick = () => {
+    localStorage.setItem("selectedProduct", btn.dataset.id);
+    location.href = "product-detail.html";
+  };
+});
+
+document.getElementById("cart-count").innerText =
+  (JSON.parse(localStorage.getItem("cart")) || []).length;
+</script>
+
+</body>
+</html>

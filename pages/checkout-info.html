@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Ma'lumotlar – Tech House</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/checkout.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <div class="header-content">
+
+      <a href="../index.html" class="logo">
+        <i class="fas fa-house-laptop"></i>
+        <span>Tech House</span>
+      </a>
+
+      <nav class="nav" id="navMenu">
+        <a href="../index.html" class="nav-link">Bosh sahifa</a>
+        <a href="about.html" class="nav-link">Biz haqimizda</a>
+        <a href="services.html" class="nav-link">Xizmatlar</a>
+        <a href="products.html" class="nav-link">Mahsulotlar</a>
+        <a href="loyalty.html" class="nav-link">Sodiqlik dasturi</a>
+        <a href="locations.html" class="nav-link">Manzillar</a>
+        <a href="contact.html" class="nav-link">Aloqa</a>
+      </nav>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <div class="header-actions">
+        <a href="wishlist.html" class="icon-btn">
+          <i class="fa-regular fa-heart"></i>
+          <span id="wishlist-count" class="badge">0</span>
+        </a>
+
+        <a href="cart.html" class="icon-btn">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-count" class="badge">0</span>
+        </a>
+
+        <a href="login.html" class="btn-primary">
+          Kirish
+        </a>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+
+<section class="checkout-section">
+  <div class="container">
+
+    <div class="checkout-stepper">
+      <div class="step completed">Savatcha</div>
+      <div class="step active">Ma'lumotlar</div>
+      <div class="step">Yetkazib berish</div>
+      <div class="step">To'lov</div>
+    </div>
+
+    <div class="checkout-grid">
+
+      <div class="checkout-form">
+        <h2>Shaxsiy ma'lumotlar</h2>
+
+        <form id="infoForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Ism</label>
+              <input type="text" required placeholder="Ismingiz">
+            </div>
+
+            <div class="form-group">
+              <label>Familiya</label>
+              <input type="text" required placeholder="Familiyangiz">
+            </div>
+
+            <div class="form-group full">
+              <label>Telefon</label>
+              <input type="tel" required placeholder="+998 xx xxx xx xx">
+            </div>
+          </div>
+
+          <button type="submit" class="btn-primary">Davom etish</button>
+        </form>
+      </div>
+
+      <div class="checkout-summary">
+        <h3>Buyurtma xulosasi</h3>
+
+        <div class="summary-row">
+          <span>Mahsulotlar (<span id="items-count">0</span>)</span>
+          <span id="subtotal">0 so'm</span>
+        </div>
+
+        <div class="summary-row">
+          <span>Yetkazib berish</span>
+          <span class="free">Bepul</span>
+        </div>
+
+        <div class="summary-total">
+          <span>Jami</span>
+          <span id="total">0 so'm</span>
+        </div>
+
+        <p class="agreement">
+          Buyurtma berish orqali siz foydalanish shartlariga rozilik bildirasiz.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script src="../js/checkout-info.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

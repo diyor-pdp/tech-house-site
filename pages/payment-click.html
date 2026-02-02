@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Click orqali to‘lov – Tech House</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/payment-click.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <div class="header-content">
+
+      <a href="../index.html" class="logo">
+        <i class="fas fa-house-laptop"></i>
+        <span>Tech House</span>
+      </a>
+
+      <nav class="nav" id="navMenu">
+        <a href="../index.html" class="nav-link">Bosh sahifa</a>
+        <a href="about.html" class="nav-link">Biz haqimizda</a>
+        <a href="services.html" class="nav-link">Xizmatlar</a>
+        <a href="products.html" class="nav-link">Mahsulotlar</a>
+        <a href="loyalty.html" class="nav-link">Sodiqlik dasturi</a>
+        <a href="locations.html" class="nav-link">Manzillar</a>
+        <a href="contact.html" class="nav-link">Aloqa</a>
+      </nav>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <div class="header-actions">
+        <a href="wishlist.html" class="icon-btn">
+          <i class="fa-regular fa-heart"></i>
+          <span id="wishlist-count" class="badge">0</span>
+        </a>
+
+        <a href="cart.html" class="icon-btn">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-count" class="badge">0</span>
+        </a>
+
+        <a href="login.html" class="btn-primary">
+          Kirish
+        </a>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+<main class="payment-page">
+
+  <a href="checkout-payment.html" class="back-link">
+    <i class="fas fa-arrow-left"></i>
+    Ortga qaytish
+  </a>
+
+  <div class="payment-card">
+
+    <div class="payment-header">
+      <div class="secure">
+        <i class="fas fa-lock"></i>
+        Xavfsiz to‘lov
+      </div>
+      <span class="badge">Click</span>
+    </div>
+
+    <h2>Karta orqali to‘lov</h2>
+
+    <input id="cardNumber" type="text" placeholder="0000 0000 0000 0000" maxlength="19">
+
+    <div class="row">
+      <input id="expiry" type="text" placeholder="MM/YY" maxlength="5">
+      <input id="holder" type="text" placeholder="ISM FAMILIYA">
+    </div>
+
+    <input id="phone" type="text" placeholder="+998901234567" maxlength="13">
+
+    <div class="security-box">
+      <i class="fas fa-lock"></i>
+      <div>
+        <strong>Xavfsizlik kafolati</strong>
+        <p>
+          Barcha to‘lovlar SSL shifrlash orqali himoyalangan.
+          Karta ma’lumotlaringiz xavfsiz saqlanadi.
+        </p>
+      </div>
+    </div>
+
+    <button id="confirmPayment">
+      To‘lovni tasdiqlash
+    </button>
+
+    <div class="amount">
+      To‘lov summasi:
+      <strong id="payAmount">0 so'm</strong>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+
+    <div class="footer-content">
+
+      <div class="footer-column">
+        <div class="logo footer-logo">
+          <i class="fas fa-house-laptop"></i>
+          <span>Tech House</span>
+        </div>
+        <p>
+          Uyingiz uchun eng zamonaviy va sifatli texnikalar.
+          Ishonchli va qulay xaridlar markazi.
+        </p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Kompaniya</h3>
+        <ul>
+          <li><a href="about.html">Biz haqimizda</a></li>
+          <li><a href="locations.html">Manzillar</a></li>
+          <li><a href="contact.html">Aloqa</a></li>
+          <li><a href="#">Bo‘sh ish o‘rinlari</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Mijozlar uchun</h3>
+        <ul>
+          <li><a href="#">Ko‘p so‘raladigan savollar</a></li>
+          <li><a href="#">Yetkazib berish</a></li>
+          <li><a href="#">Qaytarish shartlari</a></li>
+          <li><a href="loyalty.html">Maxfiylik siyosati</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Bog‘lanish</h3>
+        <ul class="contact-info">
+          <li><i class="fas fa-map-marker-alt"></i>Toshkent sh., Shayxontohur tumani</li>
+          <li><i class="fas fa-phone"></i>+998 71 200-00-00</li>
+          <li><i class="fas fa-envelope"></i>info@techhouse.uz</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Tech House. Barcha huquqlar himoyalangan.</p>
+      <div class="footer-links">
+        <a href="#">Foydalanish shartlari</a>
+        <a href="#">Maxfiylik</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<script src="../js/payment-click.js"></script>
+<script src="../js/main.js"></script>
+
+</body>
+</html>

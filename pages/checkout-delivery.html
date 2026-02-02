@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Yetkazib berish – Tech House</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/checkout.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <div class="header-content">
+
+      <a href="../index.html" class="logo">
+        <i class="fas fa-house-laptop"></i>
+        <span>Tech House</span>
+      </a>
+
+      <nav class="nav" id="navMenu">
+        <a href="../index.html" class="nav-link">Bosh sahifa</a>
+        <a href="about.html" class="nav-link">Biz haqimizda</a>
+        <a href="services.html" class="nav-link">Xizmatlar</a>
+        <a href="products.html" class="nav-link">Mahsulotlar</a>
+        <a href="loyalty.html" class="nav-link">Sodiqlik dasturi</a>
+        <a href="locations.html" class="nav-link">Manzillar</a>
+        <a href="contact.html" class="nav-link">Aloqa</a>
+      </nav>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <div class="header-actions">
+        <a href="wishlist.html" class="icon-btn">
+          <i class="fa-regular fa-heart"></i>
+          <span id="wishlist-count" class="badge">0</span>
+        </a>
+
+        <a href="cart.html" class="icon-btn">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-count" class="badge">0</span>
+        </a>
+
+        <a href="login.html" class="btn-primary">
+          Kirish
+        </a>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+
+<section class="checkout-section">
+  <div class="container">
+
+    <div class="checkout-stepper">
+      <div class="step completed">Savatcha</div>
+      <div class="step completed">Ma'lumotlar</div>
+      <div class="step active">Yetkazib berish</div>
+      <div class="step">To'lov</div>
+    </div>
+
+    <div class="checkout-grid">
+
+      <!-- LEFT -->
+      <div class="checkout-form">
+
+        <h2>Yetkazib berish manzili</h2>
+
+        <form id="deliveryForm">
+
+          <div class="form-group">
+            <label>Shahar</label>
+            <input type="text" placeholder="Toshkent" required>
+          </div>
+
+          <div class="form-group">
+            <label>Manzil</label>
+            <input type="text" placeholder="Ko‘cha va uy raqami" required>
+          </div>
+
+          <div class="form-group">
+            <label>Mo‘ljal</label>
+            <input type="text" placeholder="Masalan: Maktab yonida">
+          </div>
+
+          <!-- BUTTONS -->
+          <div class="checkout-actions">
+            <a href="checkout-info.html" class="btn-secondary">Ortga</a>
+            <button type="submit" class="btn-primary">Davom etish</button>
+          </div>
+
+        </form>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="checkout-summary">
+
+        <h3>Buyurtma xulosasi</h3>
+
+        <div class="summary-row">
+          <span>Mahsulotlar (<span id="items-count">0</span>)</span>
+          <span id="subtotal">0 so'm</span>
+        </div>
+
+        <div class="summary-row">
+          <span>Yetkazib berish</span>
+          <span class="free">Bepul</span>
+        </div>
+
+        <div class="summary-total">
+          <span>Jami</span>
+          <span id="total">0 so'm</span>
+        </div>
+
+        <p class="agreement">
+          Buyurtma berish orqali siz foydalanish shartlariga rozilik bildirasiz.
+        </p>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+
+      <div class="footer-column">
+        <div class="logo footer-logo">
+          <i class="fas fa-house-laptop"></i>
+          <span>Tech House</span>
+        </div>
+        <p>
+          Uyingiz uchun eng zamonaviy va sifatli texnikalar.
+          Ishonchli va qulay xaridlar markazi.
+        </p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Kompaniya</h3>
+        <ul>
+          <li><a href="about.html">Biz haqimizda</a></li>
+          <li><a href="locations.html">Manzillar</a></li>
+          <li><a href="contact.html">Aloqa</a></li>
+          <li><a href="#">Bo‘sh ish o‘rinlari</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Mijozlar uchun</h3>
+        <ul>
+          <li><a href="#">Ko‘p so‘raladigan savollar</a></li>
+          <li><a href="#">Yetkazib berish</a></li>
+          <li><a href="#">Qaytarish shartlari</a></li>
+          <li><a href="loyalty.html">Maxfiylik siyosati</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Bog‘lanish</h3>
+        <ul class="contact-info">
+          <li><i class="fas fa-map-marker-alt"></i>Toshkent sh., Shayxontohur tumani</li>
+          <li><i class="fas fa-phone"></i>+998 71 200-00-00</li>
+          <li><i class="fas fa-envelope"></i>techhouse@gmail.com</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Tech House. Barcha huquqlar himoyalangan.</p>
+      <div class="footer-links">
+        <a href="#">Foydalanish shartlari</a>
+        <a href="#">Maxfiylik</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="../js/checkout-delivery.js"></script>
+<script src="../js/main.js"></script>
+
+</body>
+</html>

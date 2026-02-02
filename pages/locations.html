@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manzillar – Tech House</title>
+
+  <link rel="stylesheet" href="../css/main.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <div class="header-content">
+
+      <div class="logo">
+        <i class="fas fa-house-laptop"></i>
+        <span>Tech House</span>
+      </div>
+
+      <nav class="nav" id="navMenu">
+        <a href="../index.html" class="nav-link">Bosh sahifa</a>
+        <a href="about.html" class="nav-link">Biz haqimizda</a>
+        <a href="services.html" class="nav-link">Xizmatlar</a>
+        <a href="products.html" class="nav-link">Mahsulotlar</a>
+        <a href="loyalty.html" class="nav-link">Sodiqlik dasturi</a>
+        <a href="locations.html" class="nav-link active">Manzillar</a>
+        <a href="contact.html" class="nav-link">Aloqa</a>
+      </nav>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+     <div class="header-actions">
+        <a href="/pages/wishlist.html" class="icon-btn wishlist-link">
+  <i class="far fa-heart"></i>
+  <span id="wishlist-count">0</span>
+</a>
+
+        <a href="pages/cart.html" class="icon-btn cart-btn">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="badge" id="cart-count">0</span>
+        </a>
+        <a href="login.html" class="btn-primary">Kirish</a>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <h1>Bizning manzilimiz</h1>
+    <p>Bizga tashrif buyuring yoki bog‘laning</p>
+  </div>
+</section>
+
+<section class="location-section">
+  <div class="container">
+
+    <div class="location-grid">
+
+      <div class="location-card info-card">
+        <h2>Bosh ofis va do‘kon</h2>
+
+        <p class="location-desc">
+          Tech House – zamonaviy uy texnikalari bo‘yicha ishonchli savdo markazi.
+          Siz mahsulotlarni joyida ko‘rib, mutaxassislarimizdan bepul maslahat olishingiz mumkin.
+        </p>
+
+        <div class="location-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>Toshkent sh., Shayxontohur tumani, Qoratosh ko‘chasi 15-uy</span>
+        </div>
+
+        <div class="location-item">
+          <i class="fas fa-phone"></i>
+          <span>+998 71 200-00-00</span>
+        </div>
+
+        <div class="location-item">
+          <i class="fas fa-clock"></i>
+          <span>09:00 – 20:00 (Dam olishsiz)</span>
+        </div>
+
+        <div class="location-actions">
+          <a href="tel:+998712000000" class="btn-primary">
+            <i class="fas fa-phone"></i> Qo‘ng‘iroq qilish
+          </a>
+          <a href="https://maps.google.com/?q=Qoratosh ko'chasi 15 Toshkent" target="_blank" class="btn-secondary">
+            <i class="fas fa-location-arrow"></i> Xaritada ochish
+          </a>
+        </div>
+      </div>
+
+      <div class="location-card map-card">
+        <iframe
+          src="https://www.google.com/maps?q=Qoratosh%20ko'chasi%2015%20Toshkent&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+
+      <div class="footer-column">
+        <div class="logo footer-logo">
+          <i class="fas fa-house-laptop"></i>
+          <span>Tech House</span>
+        </div>
+        <p>
+          Uyingiz uchun eng zamonaviy va sifatli texnikalar.
+          Ishonchli va qulay xaridlar markazi.
+        </p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Kompaniya</h3>
+        <ul>
+          <li><a href="about.html">Biz haqimizda</a></li>
+          <li><a href="locations.html">Manzillar</a></li>
+          <li><a href="contact.html">Aloqa</a></li>
+          <li><a href="#">Bo‘sh ish o‘rinlari</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Mijozlar uchun</h3>
+        <ul>
+          <li><a href="#">Ko‘p so‘raladigan savollar</a></li>
+          <li><a href="#">Yetkazib berish</a></li>
+          <li><a href="#">Qaytarish shartlari</a></li>
+          <li><a href="loyalty.html">Maxfiylik siyosati</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Bog‘lanish</h3>
+        <ul class="contact-info">
+          <li><i class="fas fa-map-marker-alt"></i>Toshkent sh., Shayxontohur tumani</li>
+          <li><i class="fas fa-phone"></i>+998 71 200-00-00</li>
+          <li><i class="fas fa-envelope"></i>techhouse@gmail.com</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Tech House. Barcha huquqlar himoyalangan.</p>
+      <div class="footer-links">
+        <a href="#">Foydalanish shartlari</a>
+        <a href="#">Maxfiylik</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

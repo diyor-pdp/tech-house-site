@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Savat – Tech House</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/cart.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <div class="header-content">
+
+      <a href="../index.html" class="logo">
+        <i class="fas fa-house-laptop"></i>
+        <span>Tech House</span>
+      </a>
+
+      <nav class="nav" id="navMenu">
+        <a href="../index.html" class="nav-link">Bosh sahifa</a>
+        <a href="about.html" class="nav-link">Biz haqimizda</a>
+        <a href="services.html" class="nav-link">Xizmatlar</a>
+        <a href="products.html" class="nav-link">Mahsulotlar</a>
+        <a href="loyalty.html" class="nav-link">Sodiqlik dasturi</a>
+        <a href="locations.html" class="nav-link">Manzillar</a>
+        <a href="contact.html" class="nav-link">Aloqa</a>
+      </nav>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <div class="header-actions">
+        <a href="wishlist.html" class="icon-btn">
+          <i class="fa-regular fa-heart"></i>
+          <span id="wishlist-count" class="badge">0</span>
+        </a>
+
+        <a href="cart.html" class="icon-btn">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-count" class="badge">0</span>
+        </a>
+
+        <a href="login.html" class="btn-primary">
+          Kirish
+        </a>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+
+<section class="cart-section">
+  <div class="container">
+
+    <h1>Savatcha</h1>
+
+    <div class="cart-grid">
+
+      <div class="cart-items">
+        <div id="cart-list"></div>
+      </div>
+
+      <div class="cart-summary">
+        <h3>Buyurtma xulosasi</h3>
+
+        <div class="summary-row">
+          <span>Mahsulotlar:</span>
+          <span id="subtotal">0 so'm</span>
+        </div>
+
+        <div class="summary-row">
+          <span>Yetkazib berish:</span>
+          <span>Bepul</span>
+        </div>
+
+        <div class="summary-total">
+          <span>Jami:</span>
+          <span id="total">0 so'm</span>
+        </div>
+
+        <a href="checkout-info.html" class="btn-primary full">Davom etish</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script src="../js/cart.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>
